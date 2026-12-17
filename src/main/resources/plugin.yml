@@ -1,0 +1,20 @@
+name: LemonHUD
+version: '1.0.0-SNAPSHOT'
+main: com.lemonhud.plugin.LemonHudPlugin
+api-version: '1.21'
+author: LemonHudDev
+description: Compact actionbar/HUD display with Small Caps and RGB Gradient.
+
+commands:
+  lemonhud:
+    description: Toggle or reload LemonHUD
+    usage: /lemonhud <toggle|reload|smallcaps|gradient> [args...]
+    permission: LemonHUD.use
+
+permissions:
+  LemonHUD.use:
+    description: Allows players to toggle their compact HUD
+    default: true
+  LemonHUD.admin:
+    description: Allows reloading LemonHUD config
+    default: op

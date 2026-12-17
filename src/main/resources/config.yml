@@ -1,0 +1,11 @@
+# LemonHUD Configuration (Compact / Mini HUD)
+settings:
+  # Update interval in ticks (20 ticks = 1 second)
+  update-interval-ticks: 20
+  # Convert English letters to Small Caps automatically
+  auto-small-caps: true
+  # Short & clean compact HUD line (actionbar)
+  hud-text: "<gradient:#FACC15:#F97316><sc>Lemon HUD</sc></gradient> &#64748B| &#38BDF8<sc>XYZ:</sc> &#FFFFFF{x},{y},{z} &#64748B| &#22C55E<sc>Ping:</sc> &#FFFFFF{ping}ms"
+  toggle-on: "&#22C55E<sc>Lemon HUD enabled!</sc>"
+  toggle-off: "&#F97316<sc>Lemon HUD hidden.</sc>"
+  reloaded: "&#22C55E<sc>LemonHUD config reloaded!</sc>"
